@@ -207,7 +207,7 @@ function render() {
 window.addEventListener('hashchange', () => { closeSheet(); render(); window.scrollTo(0, 0); });
 $('#backBtn').onclick = () => history.length > 1 ? history.back() : (location.hash = '#/');
 $('#moreBtn').onclick = () => openSheet(`<h2>Още</h2><div class="list">
-   <a class="item" href="#/jarvis"><div class="grow"><div class="t">J.A.R.V.I.S. 3.0</div><div class="s">EcoSol Command Center</div></div></a><div class="grow"><div class="t">Седмични отчети</div><div class="s">Excel по вашия шаблон</div></div></a>
+   <a class="item" href="#/jarvis"><div class="grow"><div class="t">J.A.R.V.I.S. 3.0</div><div class="s">EcoSol Command Center</div></div> </a> <a class="item" href="#/reports"><div class="grow"><div class="t">Седмични отчети</div><div class="s">Excel по вашия шаблон</div></div></a>
   <a class="item" href="#/info"><div class="grow"><div class="t">Информация</div><div class="s">Време, курсове, полезни източници</div></div></a>
   <a class="item" href="#/settings"><div class="grow"><div class="t">Настройки и архив</div><div class="s">Импорт на клиенти, архив, подпис, ключове</div></div></a></div>`);
 
