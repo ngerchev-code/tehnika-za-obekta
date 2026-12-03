@@ -200,7 +200,7 @@ function render() {
     '': () => viewHome(v), clients: () => viewClients(v, q), client: () => viewClient(v, parts[1]),
     catalog: () => viewCatalog(v, q), brand: () => viewBrand(v, parts[1], q), model: () => viewModel(v, parts[1]),
     offers: () => viewOffers(v, q), offer: () => viewOffer(v, parts[1]), calendar: () => viewCalendar(v, q),
-    reports: () => viewReports(v, q), info: () => viewInfo(v), settings: () => viewSettings(v)
+    reports: () => viewReports(v, q), info: () => viewInfo(v), settings: () => viewSettings(v), jarvis: () => viewJarvis(v)
   };
   (routes[r] || routes[''])();
 }
